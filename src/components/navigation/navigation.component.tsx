@@ -6,6 +6,7 @@
 
 import { FunctionComponent } from "react";
 import { NavLink } from "react-router-dom";
+import { ThemeSwitch } from "../theme-switch/theme-switch.component";
 
 export const Navigation: FunctionComponent = () => {
     return (
@@ -18,6 +19,9 @@ export const Navigation: FunctionComponent = () => {
             </li>
             <li>
                 <NavLink to={ "not-exists" }>404</NavLink>
+            </li>
+            <li>
+                <ThemeSwitch/>
             </li>
         </ul>
     )
